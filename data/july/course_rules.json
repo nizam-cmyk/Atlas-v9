@@ -1,0 +1,82 @@
+{
+  "programme_course_rules": [
+    {
+      "programme_code": "BCE",
+      "programme_name": "Bachelor of Civil Engineering with Honours",
+      "required_total_credits": 140,
+      "required_courses": [
+        "CIVE1207",
+        "CIVE1403",
+        "MPU3143",
+        "CIVE1105",
+        "CIVE1702",
+        "MATH1610",
+        "MPU3173",
+        "CIVE1208",
+        "CIVE1404",
+        "CIVE2302",
+        "CIVE2502",
+        "MATH1620",
+        "CIVE2210",
+        "CIVE2214",
+        "CIVE1106",
+        "CIVE1209",
+        "ECON1602",
+        "MPU3283",
+        "STAT3200",
+        "CIVE2107",
+        "CIVE2301",
+        "CIVE3405",
+        "CSC1511",
+        "MPU3343",
+        "CIVE2108",
+        "CIVE2303",
+        "CIVE2304",
+        "CIVE2806",
+        "CIVE3111",
+        "CIVE3112",
+        "CIVE3113",
+        "CIVE3305",
+        "LANG2604",
+        "MPU3442",
+        "CIVE3109",
+        "CIVE3211",
+        "CIVE3215",
+        "CIVE3807",
+        "CIVE4703",
+        "ENGR3102",
+        "CIVE3809",
+        "BUSS2320",
+        "CIVE3110",
+        "CIVE3212",
+        "CIVE3808",
+        "CIVE4601",
+        "CIVE4911",
+        "CIVE4114",
+        "CIVE4811",
+        "CIVE4813",
+        "CIVE4912",
+        "CIVE4219",
+        "CIVE4406",
+        "CIVE4602"
+      ],
+      "required_components": [
+        {
+          "label": "Industrial Training",
+          "type": "all_courses_required",
+          "codes": ["CIVE3809"]
+        },
+        {
+          "label": "Thesis sequence",
+          "type": "all_courses_required",
+          "codes": ["CIVE4911", "CIVE4912"]
+        },
+        {
+          "label": "MPU / university requirements",
+          "type": "all_courses_required",
+          "codes": ["MPU3143", "MPU3173", "MPU3283", "MPU3343", "MPU3442"]
+        }
+      ]
+    }
+  ]
+}
